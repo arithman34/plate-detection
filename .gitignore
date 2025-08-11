@@ -3,3 +3,4 @@
 /runs
 /src/__pycache__
 src/yolo11m.pt
+/notebooks/.ipynb_checkpoints
