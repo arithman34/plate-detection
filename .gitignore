@@ -1,0 +1,5 @@
+/data
+/notebooks/res
+/runs
+/src/__pycache__
+src/yolo11m.pt
